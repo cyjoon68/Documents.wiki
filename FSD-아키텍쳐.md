@@ -1,13 +1,13 @@
 ## 목차
-* [FSD 구성요소]()
-* [FSD 특징]()
+* [FSD 구성요소](https://github.com/cyjoon68/Documents/wiki/FSD-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90#fsd-%EA%B5%AC%EC%84%B1%EC%9A%94%EC%86%8C)
+* [FSD 특징](https://github.com/cyjoon68/Documents/wiki/FSD-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90#fsd-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%ED%8A%B9%EC%A7%95)
 
 FSD(Feature-Sliced Design) 아키텍처는 프론트엔드 애플리케이션의 개발에 유용한 아키텍처 패턴 중 하나로, 비즈니스 기능을 기준으로 애플리케이션을 슬라이스 단위로 나누어 관리하는 접근 방식입니다. 기존의 아키텍처와 달리 기능 단위로 코드를 나누어 애플리케이션의 확장성과 유지보수성이 크게 향상할 수 있습니다.
 
 ## FSD 구성요소
-* [레이어(Layers)]()
-* [슬라이스(Slices)]()
-* [세그먼트(Segments)]()
+* [레이어(Layers)](https://github.com/cyjoon68/Documents/wiki/FSD-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90#%EB%A0%88%EC%9D%B4%EC%96%B4)
+* [슬라이스(Slices)](https://github.com/cyjoon68/Documents/wiki/FSD-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90#%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8A%A4)
+* [세그먼트(Segments)](https://github.com/cyjoon68/Documents/wiki/FSD-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90#%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8)
 
 ### 레이어
 레이어는 FSD에서 최상위 디렉토리입니다. 레이어는 최대 7로 제한되어 있습니다.
